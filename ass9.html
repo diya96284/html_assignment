@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .container{
+            width: 100%; 
+            height: 100vh;
+            background-color: powderblue;
+            justify-items: center;
+            align-content: center;
+        }
+        .margin{
+            height: 90%;
+            width: 85%;
+            background-color: white;
+        }
+        .padding{
+            width: 90%;
+            height: 85%;
+            background-color: snow;
+            border: 70px solid lightblue;
+            margin: 30px 30px 50px 60px;
+            padding: 40px 40px 130px 40px;
+        }
+        .content{
+            width: 95%;
+            height: 100%;
+            background-color: wheat;
+            justify-items: center;
+            align-content: center;
+        }
+        .p{
+            font-size: 30px;
+            color: white;
+            font-family: Arial, Helvetica, sans-serif;
+            text-transform: capitalize;
+        }
+        .content-top{
+            position: absolute;
+            top: 0px;
+            align-content: center;
+            padding-top: 5px;
+            
+        }
+        .content-bottom{
+            position: absolute;
+            bottom: 0px;
+             align-content: center;
+             padding-bottom: 5px;
+        }
+        .content-left{
+            position: absolute;
+            top: 340px;
+            left: 35px;
+        }
+        .content-right{
+            position: absolute;
+            top: 340px;
+            right: 30px;
+        }
+        .content-margin{
+            position: relative;
+            top: 15px;
+            left: 48px;
+        }
+        .content-border{
+            position: relative;
+            top: -90px;
+            left: -100px;
+        }
+        .content-padding{
+            top: 10px;
+            left: 400px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <p class="content-top">top</p>
+        <p class="content-bottom">bottom</p>
+        <p class="content-left">left</p>
+        <p class="content-right">right</p>
+        <div class="margin">
+            <p class="content-margin">Margin</p>
+            <div class="padding">
+                <p class="content-border">Border</p>
+                <p class="content-padding">Padding</p>
+                <div class="content">
+                    <p class="content-content">Content</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

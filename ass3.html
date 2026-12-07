@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>flexbox layout</title>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+        .container{
+            width: 100%;
+            height: 100vh;
+            background-color: aqua;
+            color: white;
+            text-align: center;
+            text-transform: capitalize;
+        }
+        .heading{
+            width: 100%;
+            height: 10%;
+            background-color: gray;
+            border: 2px solid black;
+            align-content: center;
+        }
+        .header,.footer{
+            width: 100%;
+            height: 20%;
+            background-color: green;
+            border: 2px solid black;
+            align-content: center;
+        }
+        .container{
+            width: 100%;
+            height: 100vh;
+            background-color: aqua;
+            color: white;
+            text-align: center;
+            text-transform: capitalize;
+        }
+        .heading{
+            width: 100%;
+            height: 20%;
+            background-color: gray;
+            border: 2px solid black;
+            align-content: center;
+        }
+        .header,.footer{
+             width: 100%;
+            height: 20%;
+            background-color: green;
+            border: 2px solid black;
+            align-content: center;
+        }
+        .main{
+            width: 100%;
+            height: 50%;
+            display: flex;
+        }
+        .left{
+            width: 25%;
+            height: 100%;
+            background-color:orange;
+            border: 2px solid black;
+            align-content: center;
+        }
+        .right{
+            height: 100%;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+        .top{
+            width: 100%;
+            height: 50%;
+            background-color: yellow;
+            border: 2px solid black;
+            align-content: center;
+        }
+        .bottom{
+            width: 100%;
+            height: 50%;
+            display: flex;
+        }
+        .content2,.content3{
+            width: 50%;
+            height: 100%;
+            background-color: blueviolet;
+            border: 2px solid black;
+        }
+      </style>
+</head>
+<body>
+<div class="container">
+    <div class="heading">flexbox layout</div>
+    <div class="header">header</div>
+    <div class="main">
+        <div class="left">slide</div>
+        <div class="right">
+            <div class="top">content1</div>
+            <div class="bottom">
+                <div class="content2">content2</div>
+                <div class="content3">content3</div>
+            </div>
+        </div>
+    </div>
+    <div class="footer">footer</div>
+</div>
+</body>
+</html>
